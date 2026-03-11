@@ -1,0 +1,35 @@
+[
+    {
+        "id": "850c9925-6389-4b15-9701-5aba2299d44c",
+        "course_name": "COMS ",
+        "course_code": "2600",
+        "term": "Winter",
+        "title": "Museum Scavenger Hunt",
+        "due_date": "2026-03-12",
+        "priority": "Low",
+        "status": "Not Started",
+        "created_at": "2026-03-11 13:48:16"
+    },
+    {
+        "id": "a151d3ae-382d-4196-9d5c-278ccdb78746",
+        "course_name": "COMS 2600",
+        "course_code": "2600",
+        "term": "WINTER",
+        "title": "QUIZ ",
+        "due_date": "2026-03-12",
+        "priority": "Low",
+        "status": "Not Started",
+        "created_at": "2026-03-11 13:49:05"
+    },
+    {
+        "id": "9c86db79-f338-4f8f-a2fc-e7c6d056f057",
+        "course_name": "COMS",
+        "course_code": "2004",
+        "term": "WINTER",
+        "title": "ASSIGNMENT 3 : Research Methods Test Drive ",
+        "due_date": "2026-03-20",
+        "priority": "High",
+        "status": "Not Started",
+        "created_at": "2026-03-11 13:50:12"
+    }
+]
